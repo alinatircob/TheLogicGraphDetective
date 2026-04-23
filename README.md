@@ -36,8 +36,8 @@ Codul este organizat logic, respectând principiile SOLID:
 
 ## 🎮 Cum se joacă
 
-1. **Investighează Tabla:** Pe masa ta se află pozele suspecților, locațiile, armele și documentele procedurale.
-2. **Conectează Indiciile:** Folosește click stânga pentru a trage ațe (Spline-uri Bezier) între documente, locații și suspecți.
+1. **Investighează Tabla:** Pe masa ta se află pozele suspecților, locațiile, armele și documentele procedurale. Folosește click stânga pe un anumit item pentru a afla mai multe despre el. 
+2. **Conectează Indiciile:** Apasă click pe un item și ține apasat pentru a trage ațe (Spline-uri Bezier) între documente, locații și suspecți.
 3. **Găsește Contradicțiile:** Dacă încerci să creezi o legătură care încalcă o lege a fizicii sau un alibi (ex: un suspect nu poate fi în două locuri în același timp), jocul va intra în modul **Mind Palace**. Tabla va levita, hologramele vor suferi un efect de *Glitch*, iar ața greșită se va rupe.
 4. **Ferește-te de Red Herrings:** Jocul generează intenționat dovezi circumstanțiale pentru inocenți. Trebuie să coroborezi **Ora** crimei cu **Arma** și **Locația** pentru a găsi adevăratul vinovat.
 5. **Rezolvă Cazul:** Apasă butonul "Rezolvă Cazul" când ai legat corect Criminalul de Victimă, Locație și Arma Crimei. Dacă ai dreptate, câștigi!
